@@ -1,0 +1,6 @@
+{
+  "name": "WILD SURVIVAL 3D",
+  "description": "A fully playable 3D open-world survival game featuring dynamic day-night cycles, forests, mountains, lakes, wildlife AI, resource gathering, shelter building, crafting, and missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
